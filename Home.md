@@ -87,7 +87,7 @@ It is very simple. Right ? Lets fetch records from database by creating data rea
 
 After fill data into DTO object, remember to close data reader. Connection needs to keep alive to fetch data. hence the framework keep connection open until data reader is closed.
 
-# Configure multiple Database server
+## Configure multiple Database server
 
 The framework support to configure multiple database server. In case of disaster or for any other reason, the main database server goes down, the framework connect to backup server automatically and when the main database server back to operation, the framework automatically switch back to main server.
 
