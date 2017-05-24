@@ -40,19 +40,19 @@ Nuget package AF.DataAccessor is installed and below configuration (Highlighted 
     
 `</configSections>`
 
-`<AFServerSection>                                                    
-<Elements>                                                                      
-<add Order="1" ServerName="localhost" />                                                            
-</Elements>                                                                         
-</AFServerSection>`                                                             
+`<AFServerSection>`                                                         
+`<Elements>`                                                                  
+`<add Order="1" ServerName="localhost" />`                                                  
+`</Elements>`                                                             
+`</AFServerSection>`                                                                  
 
-`<AFDatabaseSection>                                                      
-<Elements>                                                                            
-<add Name="AF" InitialCatalog="Database Name" UserID="userID" Password="password" />                                
-</Elements>                                                                         
-</AFDatabaseSection>`                                                                              
+`<AFDatabaseSection>`                                                             
+`<Elements>`                                                                  
+`<add Name="AF" InitialCatalog="Database Name" UserID="userID" Password="password" />`                      
+`</Elements>`                                                                           
+`</AFDatabaseSection>`                                                                       
 
-`</configuration>`                                    
+`</configuration>`                                                       
 
 
 Change server name, Initial Catalog, user id and password as per your environment. If you want to use windows authentication to connect sql server, then remove UserID & Password attribute.
