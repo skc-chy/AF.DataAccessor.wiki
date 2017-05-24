@@ -40,29 +40,29 @@ Nuget package AF.DataAccessor is installed and below configuration (Highlighted 
     
 `</configSections>`
 
-`<AFServerSection>
-<Elements>
-<add Order="1" ServerName="localhost" />
-</Elements>
-</AFServerSection>`
+`<AFServerSection>                                                    
+<Elements>                                                                      
+<add Order="1" ServerName="localhost" />                                                            
+</Elements>                                                                         
+</AFServerSection>`                                                             
 
-`<AFDatabaseSection>
-<Elements>
-<add Name="AF" InitialCatalog="Database Name" UserID="userID" Password="password" />
-</Elements>
-</AFDatabaseSection>`
+`<AFDatabaseSection>                                                      
+<Elements>                                                                            
+<add Name="AF" InitialCatalog="Database Name" UserID="userID" Password="password" />                                
+</Elements>                                                                         
+</AFDatabaseSection>`                                                                              
 
-`</configuration>`
+`</configuration>`                                    
 
 
 Change server name, Initial Catalog, user id and password as per your environment. If you want to use windows authentication to connect sql server, then remove UserID & Password attribute.
 
 
-`<AFDatabaseSection>
-<Elements>
-<add Name="AF" InitialCatalog="Database Name" />
-</Elements>
-</AFDatabaseSection>`
+`<AFDatabaseSection>                                            
+<Elements>                                                
+<add Name="AF" InitialCatalog="Database Name" />                                               
+</Elements>                                                            
+</AFDatabaseSection>`                                                              
 
 
 Now add Data access class in your project and decorate the class with Attribute AFDataStore and pass connection key into the attribute. here, connection key is AF which is default name, added with installation. you may change the connection key in web.config - > AFDatabaseSection.
@@ -95,12 +95,12 @@ The framework takes max 15 minute time for switch operation.
 
 Lets configure the framework with two database server. open Web.config file and update below section.
 
-`<AFServerSection>
-<Elements>
-<add Order="1" ServerName="localhost" />
-<add Order="2" ServerName="server2" />
-</Elements>
-</AFServerSection>`
+`<AFServerSection>`                                           
+`<Elements>`                                                
+`<add Order="1" ServerName="localhost" />`                                          
+`<add Order="2" ServerName="server2" />`                                        
+`</Elements>`                                     
+`</AFServerSection>`                                               
 
 
 By *Order*, component decides main server and backup server. The server with *Order=1* has highest priority and would be treated as main server. The server with *Order=2* has lower priority and would be considered as backup server. You can change the main & backup server by changing the *Order* no.
