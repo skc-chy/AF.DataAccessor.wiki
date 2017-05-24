@@ -107,7 +107,7 @@ By *Order*, component decides main server and backup server. The server with *Or
 
 With this component, you can configure n number of database server, each with unique *Order* number. However configure more than two database server practically not required.
 
-!! Performance
+## Performance
 Performance is one of the key attribute while deciding the Data accessor component. The component perform better than Enterprise Library and Entity framework (Both Pure & Hybrid model).
 
 Insert operation was performed to insert 100000 Records to a single table with 9 columns. 
