@@ -31,7 +31,7 @@ Now go to Tools->NuGet Package Manage->Package Manager console and type command 
 Nuget package AF.DataAccessor is installed and below configuration (Highlighted lines) added in web.config file. Before install package, ensure `<configSections> </configSections>` is in config file. 
 
 
-`<configuration>`
+`<configuration>`                                        
 `<configSections>`
 
 `<section name="AFServerSection" requirePermission="false"` `type="Architecture.Foundation.DataAccessor.Configuration.Server.AFServerSection, Architecture.Foundation.DataAccessor" />`
