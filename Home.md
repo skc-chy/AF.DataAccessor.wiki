@@ -32,41 +32,20 @@ Now go to Tools->NuGet Package Manage->Package Manager console and type command 
 
 ![](https://github.com/skc-chy/AF.Images/blob/master/AF.DataAccessor/Step5.PNG)
 
-Nuget package AF.DataAccessor is installed and below configuration (Highlighted lines) added in web.config file. Before install package, ensure `<configSections> </configSections>` is in config file. 
+Nuget package AF.DataAccessor is installed and below JSON file will be added in the project
 
+`AFDataAccessor.json`
 
-`<configuration>`                                        
-`<configSections>`
+Open the file and Change server name, Initial Catalog, user id and password as per your environment. If you want to use windows authentication to connect sql server, then remove UserID & Password attribute.
 
-`<section name="AFServerSection" requirePermission="false"` `type="Architecture.Foundation.DataAccessor.Configuration.Server.AFServerSection, Architecture.Foundation.DataAccessor" />`
+`{`
+  `"ConnectionStrings": {`
+    `"AF":  "Server=My_SERVER;Database=mydatabase;User Id=YOUR_USER;Password=YOUR_PASSWORD;MultipleActiveResultSets=true",`
 
-`<section name="AFDatabaseSection" requirePermission="false"` `type="Architecture.Foundation.DataAccessor.Configuration.Database.AFDatabaseSection,` `Architecture.Foundation.DataAccessor" />`
-    
-`</configSections>`
-
-`<AFServerSection>`                                                         
-`<Elements>`                                                                  
-`<add Order="1" ServerName="localhost" />`                                                  
-`</Elements>`                                                             
-`</AFServerSection>`                                                                  
-
-`<AFDatabaseSection>`                                                             
-`<Elements>`                                                                  
-`<add Name="AF" InitialCatalog="Database Name" UserID="userID" Password="password" />`                      
-`</Elements>`                                                                           
-`</AFDatabaseSection>`                                                                       
-
-`</configuration>`                                                       
-
-
-Change server name, Initial Catalog, user id and password as per your environment. If you want to use windows authentication to connect sql server, then remove UserID & Password attribute.
-
-
-`<AFDatabaseSection>`                                                                                                  
-`<Elements>`                                                                                            
-`<add Name="AF" InitialCatalog="Database Name" />`                                                
-`</Elements>`                                                         
-`</AFDatabaseSection>`                                                                                            
+    `"AF2": "Server=My_SERVER;Database=mydatabase;User Id=YOUR_USER;Password=YOUR_PASSWORD;MultipleActiveResultSets=true"`
+  `}`
+`}`
+                                                                                         
 
 
 Now add Data access class in your project and decorate the class with Attribute AFDataStore and pass connection key into the attribute. here, connection key is AF which is default name, added with installation. you may change the connection key in web.config - > AFDatabaseSection.
