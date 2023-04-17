@@ -8,7 +8,7 @@ Generally, Architects and developers prefer Ado.net for performance over Entity 
 The sql connector AF.DataAccessor can make life easy by taking care of connection management.It also support multiple database connection. 
 
 ## Step by step implementation guide
-First, create a new project. here, i am creating web project. you can also choose window or console project.
+First, create a new project. here, i am creating console application. you can also choose window or web project.
 
 ![](http://i.imgur.com/ramE5bC.png)
 
