@@ -5,7 +5,7 @@ There are two different approach to connect sql database. First, ado.net with st
 
 Generally, Architects and developers prefer Ado.net for performance over Entity framework. But biggest pain point of Ado.net is, Developers need to write some piece of code for managing connection. improper connection management can lead to connection leakage.
 
-The sql connector AF.DataAccessor can make life easy by taking care of connection management and on top of that, it provides support for Disaster Recovery. 
+The sql connector AF.DataAccessor can make life easy by taking care of connection management.It also support multiple database connection. 
 
 ## Step by step implementation guide
 First, create a new project. here, i am creating web project. you can also choose window or console project.
