@@ -30,7 +30,7 @@ Select framework and click on Create. It will create new console application.
 
 Now go to Tools->NuGet Package Manage->Package Manager console and type command  install-package AF.DataAccessor. 
 
-![](http://i.imgur.com/3tjWbCf.png)
+![](https://github.com/skc-chy/AF.Images/blob/master/AF.DataAccessor/Step5.PNG)
 
 Nuget package AF.DataAccessor is installed and below configuration (Highlighted lines) added in web.config file. Before install package, ensure `<configSections> </configSections>` is in config file. 
 
