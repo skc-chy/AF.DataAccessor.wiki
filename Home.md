@@ -37,8 +37,9 @@ Nuget package AF.DataAccessor is installed and below JSON file will be added in 
 `AFDataAccessor.json`
 
 Right click on this file and set below property:
+
 `Build Action: Content`
-`Copy to Output Directory : Copy always'
+`Copy to Output Directory : Copy always`
 
 ![](https://github.com/skc-chy/AF.Images/blob/master/AF.DataAccessor/Step6.PNG)
 
