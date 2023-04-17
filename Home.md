@@ -32,9 +32,16 @@ Now go to Tools->NuGet Package Manage->Package Manager console and type command 
 
 ![](https://github.com/skc-chy/AF.Images/blob/master/AF.DataAccessor/Step5.PNG)
 
-Nuget package AF.DataAccessor is installed and below JSON file will be added in the project
+Nuget package AF.DataAccessor is installed and below JSON file will be added in the project. 
 
 `AFDataAccessor.json`
+
+Right click on this file and set below property:
+`Build Action: Content`
+`Copy to Output Directory : Copy always'
+
+![](https://github.com/skc-chy/AF.Images/blob/master/AF.DataAccessor/Step6.PNG)
+
 
 Open the file and Change server name, Initial Catalog, user id and password as per your environment. If you want to use windows authentication to connect sql server, then remove UserID & Password attribute.
 
