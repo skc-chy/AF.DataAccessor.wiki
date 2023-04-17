@@ -10,7 +10,7 @@ The sql connector AF.DataAccessor can make life easy by taking care of connectio
 ## Step by step implementation guide
 First, create a new project. here, i am creating console application. you can also choose window or web project.
 
-![](https://github.com/skc-chy/AF.Images/blob/main/Step1.PNG)
+![](https://github.com/skc-chy/AF.Images/blob/master/AF.DataAccessor/Step1.PNG)
 
 
 Click on Next, it will open up next window. 
