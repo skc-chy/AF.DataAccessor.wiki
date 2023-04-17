@@ -15,13 +15,17 @@ First, create a new project. here, i am creating console application. you can al
 
 Click on Next, it will open up next window. 
 
-![](http://i.imgur.com/tYCRkmz.png)
+![](https://github.com/skc-chy/AF.Images/blob/master/AF.DataAccessor/Step2.PNG)
 
 
-Click OK, it will add new web form application. 
+Click Next, it will open up next window. 
 
 
-![](http://i.imgur.com/dFTTPWZ.png)
+![](https://github.com/skc-chy/AF.Images/blob/master/AF.DataAccessor/Step3.PNG)
+
+Select framework and click on Create. It will create new console application.
+
+![](https://github.com/skc-chy/AF.Images/blob/master/AF.DataAccessor/Step4.PNG)
 
 
 Now go to Tools->NuGet Package Manage->Package Manager console and type command  install-package AF.DataAccessor. 
