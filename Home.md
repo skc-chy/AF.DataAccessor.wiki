@@ -13,7 +13,7 @@ First, create a new project. here, i am creating console application. you can al
 ![](https://github.com/skc-chy/AF.Images/blob/main/Step1.PNG)
 
 
-Click on OK, it will open up next window. 
+Click on Next, it will open up next window. 
 
 ![](http://i.imgur.com/tYCRkmz.png)
 
